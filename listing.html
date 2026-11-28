@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Saunas | Kuivasjärven Rantasaunat</title>
     <link rel="stylesheet" href="style.css">
+    <script src="api.js" defer></script>
     <script src="app.js" defer></script>
 </head>
 <body>
@@ -27,51 +28,16 @@
         <div class="filter-buttons" role="group" aria-labelledby="filter-label">
             <button type="button" data-filter="all" aria-pressed="true">All saunas</button>
             <button type="button" data-filter="5" aria-pressed="false">5 or more people</button>
-            <button type="button" data-filter="7" aria-pressed="false">7 or more people</button>
+            <button type="button" data-filter="9" aria-pressed="false">9 or more people</button>
         </div>
-        <p id="sauna-status" role="status">Showing 3 of 3 saunas</p>
+        <p id="sauna-status" role="status">Loading saunas…</p>
     </div>
-    <div class="card-grid" id="sauna-list">
-	<article class="card" data-capacity="8">
-		<img class="card-img" src="images/smoke.png" alt="Smoke sauna on the shore of Kuivasjärvi" width="600" height="400">
-		<div class="card-body">
-			<h2>Smoke Sauna</h2>
-			<p>Traditional Finnish smoke sauna with no chimney. Heated for hours before you arrive, with soft heat and a smoky scent. Dark wood, quiet and slow.</p>
-			<dl class="card-facts">
-				<div><dt>Capacity</dt><dd>up to 8 people</dd></div>
-				<div><dt>Weekday</dt><dd>180 €</dd></div>
-				<div><dt>Weekend</dt><dd>220 €</dd></div>
-			</dl>
-			<a class="card-link" href="contact.html">Request the smoke sauna</a>
-		</div>
-	</article>
-    	<article class="card" data-capacity="6">
-		<img class="card-img" src="images/sauna2.png" alt="Wood-fired lakeside sauna with a jetty into the lake" width="600" height="400">
-		<div class="card-body">
-			<h2>Wood-Fired Lakeside Sauna</h2>
-			<p>Classic wood-burning stove right at the water. Step from the bench to the jetty and swim in the lake. Firewood is included.</p>
-			<dl class="card-facts">
-				<div><dt>Capacity</dt><dd>up to 6 people</dd></div>
-				<div><dt>Weekday</dt><dd>150 €</dd></div>
-				<div><dt>Weekend</dt><dd>190 €</dd></div>
-			</dl>
-			<a class="card-link" href="contact.html">Request the lakeside sauna</a>
-		</div>
-	</article>
-    	<article class="card" data-capacity="4">
-		<img class="card-img" src="images/cabin.png" alt="Small wooden cabin sauna in the forest" width="600" height="400">
-		<div class="card-body">
-			<h2>Cabin Sauna</h2>
-			<p>Small, cosy cabin for a quiet evening in a small group. Electric heater, so it is ready quickly and easy to adjust.</p>
-			<dl class="card-facts">
-				<div><dt>Capacity</dt><dd>up to 4 people</dd></div>
-				<div><dt>Weekday</dt><dd>90 €</dd></div>
-				<div><dt>Weekend</dt><dd>120 €</dd></div>
-			</dl>
-			<a class="card-link" href="contact.html">Request the cabin sauna</a>
-		</div>
-	</article>
-    </div>
+    <div class="card-grid" id="sauna-list"></div>
+    <noscript><p class="noscript">This page needs JavaScript to show the saunas. Please use the contact page.</p></noscript>
+    <p class="list-buttons">
+        <button type="button" id="more-button" hidden>Show more saunas</button>
+        <button type="button" id="retry-button" hidden>Try again</button>
+    </p>
     </div>
     </main>
     <footer class="site-footer">
@@ -86,4 +52,5 @@
 	</ul>
     </footer>
 </body>
+</html>
 </html>
