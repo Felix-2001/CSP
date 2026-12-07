@@ -13,3 +13,4 @@ AI used: Claude
 | Listing filter (E3) | Claude wrote app.js and the filter bar, based on the examples from Lecture 5 |
 | Contact form (E3) | Claude wrote form.js, the form markup, the popover and the CSS, based on the examples from Lecture 6. I tested it with keyboard only |
 | Updated App.js | claude wrote better js for app.js and listings.html |
+| React listing (E5) | Claude set up app/ (Vite + React + TypeScript), wrote the components, the router, api.ts and the GitHub Actions workflow, and measured vanilla and React with Lighthouse for react.md. Based on react-base-1 and react-base-2 from the lectures |
